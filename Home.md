@@ -1,0 +1,1 @@
+This is a website experimenting with my profile pictures. In my Job, I ad worked on the placement of profile image on a screen. It was very important that the image was clear,  Here I wanted to explore what happens if the image is distorted. 
